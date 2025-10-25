@@ -1,0 +1,61 @@
+image,method,params,output_file,keypoint_count,mean_response
+cameraman.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=3",cameraman_harris_s0_k0.04_thr0.01_md3.png,185,0.5451631906529387
+cameraman.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=7",cameraman_harris_s0_k0.04_thr0.01_md7.png,107,0.7243398271889107
+cameraman.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=3",cameraman_harris_s0_k0.04_thr0.2_md3.png,30,1.9797962128182272
+cameraman.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=7",cameraman_harris_s0_k0.04_thr0.2_md7.png,26,2.0385809853516563
+cameraman.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=3",cameraman_harris_s0_k0.06_thr0.01_md3.png,179,0.48415314007073434
+cameraman.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=7",cameraman_harris_s0_k0.06_thr0.01_md7.png,103,0.6341071640771287
+cameraman.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=3",cameraman_harris_s0_k0.06_thr0.2_md3.png,28,1.778051052363311
+cameraman.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=7",cameraman_harris_s0_k0.06_thr0.2_md7.png,23,1.869863623152694
+cameraman.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.01",cameraman_orb_s0_nk500_ft0.01.png,500,
+cameraman.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.2",cameraman_orb_s0_nk500_ft0.2.png,500,
+cameraman.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.01",cameraman_orb_s0_nk1000_ft0.01.png,1000,
+cameraman.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.2",cameraman_orb_s0_nk1000_ft0.2.png,897,
+checkerboard.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=3",checkerboard_harris_s0_k0.04_thr0.01_md3.png,49,5.196879845452691
+checkerboard.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=7",checkerboard_harris_s0_k0.04_thr0.01_md7.png,49,5.196879845452691
+checkerboard.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=3",checkerboard_harris_s0_k0.04_thr0.2_md3.png,49,5.196879845452691
+checkerboard.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=7",checkerboard_harris_s0_k0.04_thr0.2_md7.png,49,5.196879845452691
+checkerboard.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=3",checkerboard_harris_s0_k0.06_thr0.01_md3.png,49,4.640582703780767
+checkerboard.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=7",checkerboard_harris_s0_k0.06_thr0.01_md7.png,49,4.640582703780767
+checkerboard.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=3",checkerboard_harris_s0_k0.06_thr0.2_md3.png,49,4.640582703780767
+checkerboard.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=7",checkerboard_harris_s0_k0.06_thr0.2_md7.png,49,4.640582703780767
+checkerboard.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.01",checkerboard_orb_s0_nk500_ft0.01.png,500,
+checkerboard.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.2",checkerboard_orb_s0_nk500_ft0.2.png,402,
+checkerboard.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.01",checkerboard_orb_s0_nk1000_ft0.01.png,1000,
+checkerboard.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.2",checkerboard_orb_s0_nk1000_ft0.2.png,402,
+coin.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=3",coin_harris_s0_k0.04_thr0.01_md3.png,228,0.17438912644270485
+coin.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=7",coin_harris_s0_k0.04_thr0.01_md7.png,118,0.2412288433911893
+coin.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=3",coin_harris_s0_k0.04_thr0.2_md3.png,14,1.05760720837798
+coin.png,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=7",coin_harris_s0_k0.04_thr0.2_md7.png,13,1.0805652642844077
+coin.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=3",coin_harris_s0_k0.06_thr0.01_md3.png,209,0.1511140448983496
+coin.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=7",coin_harris_s0_k0.06_thr0.01_md7.png,110,0.21247327811109173
+coin.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=3",coin_harris_s0_k0.06_thr0.2_md3.png,13,0.9034689241620265
+coin.png,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=7",coin_harris_s0_k0.06_thr0.2_md7.png,12,0.9287242470401434
+coin.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.01",coin_orb_s0_nk500_ft0.01.png,500,
+coin.png,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.2",coin_orb_s0_nk500_ft0.2.png,500,
+coin.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.01",coin_orb_s0_nk1000_ft0.01.png,1000,
+coin.png,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.2",coin_orb_s0_nk1000_ft0.2.png,629,
+test_1.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=3",test_1_harris_s0_k0.04_thr0.01_md3.png,92,0.05367658686481821
+test_1.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=7",test_1_harris_s0_k0.04_thr0.01_md7.png,64,0.06648377130792865
+test_1.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=3",test_1_harris_s0_k0.04_thr0.2_md3.png,2,1.0871601162562388
+test_1.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=7",test_1_harris_s0_k0.04_thr0.2_md7.png,2,1.0871601162562388
+test_1.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=3",test_1_harris_s0_k0.06_thr0.01_md3.png,87,0.047301290313946975
+test_1.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=7",test_1_harris_s0_k0.06_thr0.01_md7.png,58,0.06119634528691666
+test_1.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=3",test_1_harris_s0_k0.06_thr0.2_md3.png,2,0.956116163313331
+test_1.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=7",test_1_harris_s0_k0.06_thr0.2_md7.png,2,0.956116163313331
+test_1.JPG,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.01",test_1_orb_s0_nk500_ft0.01.png,500,
+test_1.JPG,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.2",test_1_orb_s0_nk500_ft0.2.png,361,
+test_1.JPG,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.01",test_1_orb_s0_nk1000_ft0.01.png,1000,
+test_1.JPG,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.2",test_1_orb_s0_nk1000_ft0.2.png,361,
+test_2.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=3",test_2_harris_s0_k0.04_thr0.01_md3.png,1319,0.8842939252867147
+test_2.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.01, min_dist=7",test_2_harris_s0_k0.04_thr0.01_md7.png,473,1.1651453246702104
+test_2.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=3",test_2_harris_s0_k0.04_thr0.2_md3.png,287,2.5442973113838576
+test_2.JPG,harris,"pre_sigma=0, k=0.04, thr_rel=0.2, min_dist=7",test_2_harris_s0_k0.04_thr0.2_md7.png,147,2.771302926327772
+test_2.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=3",test_2_harris_s0_k0.06_thr0.01_md3.png,1307,0.7838062190965237
+test_2.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.01, min_dist=7",test_2_harris_s0_k0.06_thr0.01_md7.png,470,1.039190151567725
+test_2.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=3",test_2_harris_s0_k0.06_thr0.2_md3.png,273,2.3132099906574406
+test_2.JPG,harris,"pre_sigma=0, k=0.06, thr_rel=0.2, min_dist=7",test_2_harris_s0_k0.06_thr0.2_md7.png,144,2.5008895481879656
+test_2.JPG,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.01",test_2_orb_s0_nk500_ft0.01.png,500,
+test_2.JPG,orb,"pre_sigma=0, n_keypoints=500, fast_threshold=0.2",test_2_orb_s0_nk500_ft0.2.png,500,
+test_2.JPG,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.01",test_2_orb_s0_nk1000_ft0.01.png,1000,
+test_2.JPG,orb,"pre_sigma=0, n_keypoints=1000, fast_threshold=0.2",test_2_orb_s0_nk1000_ft0.2.png,1000,

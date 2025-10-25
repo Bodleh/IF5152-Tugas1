@@ -1,0 +1,2 @@
+image,detected_corners,pattern_size,square_size,homography_txt,rectified_image,rmse_img_to_grid
+checkerboard.png,49,7x7 (inner),25,checkerboard_H_img2grid.txt,checkerboard_rectified.png,1.2029308891214896e-05
